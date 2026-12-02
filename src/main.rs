@@ -1,6 +1,7 @@
 use std::io;
 use anyhow::Result;
 mod day1;
+mod day2;
 
 
 fn main() -> Result<()> {
@@ -14,7 +15,7 @@ fn main() -> Result<()> {
 
     match choice {
         1 => Ok(day1::execute()?),
-        // 2 => Ok(day2::execute()?),
+        2 => Ok(day2::execute()?),
         // 3 => Ok(day3::execute()?),
         // 4 => day4::execute(),
         // 5 => day5::execute(),

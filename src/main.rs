@@ -4,6 +4,7 @@ mod day1;
 mod day2;
 mod day3;
 mod day4;
+mod day5;
 
 
 fn main() -> Result<()> {
@@ -20,6 +21,7 @@ fn main() -> Result<()> {
         2 => Ok(day2::execute()?),
         3 => Ok(day3::execute()?),
         4 => Ok(day4::execute()?),
+        5 => Ok(day5::execute()?),
         // 5 => day5::execute(),
         // 6 => day6::execute(),
         // 7 => day7::execute(),
